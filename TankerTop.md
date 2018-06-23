@@ -18,4 +18,4 @@ But to avoid putting comparing tanks with 1,000 or more battles with tanks 10 ba
 
 On the case of the `Tanker` command only the top 5 of the list will be returned.
 
-This way for a veteran player the minimum numbers of battles would be 250 battles; for a newbie maybe 10 battles.
+This way for a veteran player the minimum numbers of battles may be 250 battles; for a newbie may be 10 battles.
